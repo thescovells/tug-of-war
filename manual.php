@@ -1,6 +1,6 @@
 <?php
-$app_slug = 'direction';
-$page_title = 'Facilitator Manual - Direction';
+$app_slug = 'tug-of-war';
+$page_title = 'Facilitator Manual - Tug of War';
 require_once __DIR__ . '/header.php';
 ?>
 
@@ -22,8 +22,8 @@ require_once __DIR__ . '/header.php';
                 <h3 class="font-display font-black text-2xl uppercase">Create Your Alignment Project</h3>
             </div>
             <ul class="space-y-2.5 text-gray-700 text-sm leading-relaxed list-disc list-inside">
-                <li><strong>Sign In via Magic Link:</strong> Visit <a href="/direction/login.php" class="text-brand-orange underline font-semibold">/direction/login.php</a> and enter your email for a passwordless 15-minute sign-in link.</li>
-                <li><strong>Build Manually or Import CSVs:</strong> Use <em>+ Build Project</em> in the Dashboard or upload 3 CSVs (Profiling Questions, Bipole Rating Scales, and 2D Matrices). See the built-in <a href="/direction/schema_guide.php" class="text-brand-orange underline font-semibold">CSV Schema Guide</a> and <a href="/direction/builder_guide.php" class="text-brand-orange underline font-semibold">Builder Guide</a> for exact formatting.</li>
+                <li><strong>Sign In via Magic Link:</strong> Visit <a href="/tug-of-war/login.php" class="text-brand-orange underline font-semibold">/tug-of-war/login.php</a> and enter your email for a passwordless 15-minute sign-in link.</li>
+                <li><strong>Build Manually or Import CSVs:</strong> Use <em>+ Build Project</em> in the Dashboard or upload 3 CSVs (Profiling Questions, Bipole Rating Scales, and 2D Matrices). See the built-in <a href="/tug-of-war/schema_guide.php" class="text-brand-orange underline font-semibold">CSV Schema Guide</a> and <a href="/tug-of-war/builder_guide.php" class="text-brand-orange underline font-semibold">Builder Guide</a> for exact formatting.</li>
                 <li><strong>Schema Lock Safety:</strong> Once a Wave receives its first respondent, question IDs and matrix bindings lock automatically to preserve longitudinal statistical integrity.</li>
             </ul>
         </div>
@@ -34,7 +34,7 @@ require_once __DIR__ . '/header.php';
                 <h3 class="font-display font-black text-2xl uppercase">Launch Anonymous Survey Waves</h3>
             </div>
             <ul class="space-y-2.5 text-gray-700 text-sm leading-relaxed list-disc list-inside">
-                <li><strong>Create Wave 1:</strong> Inside your project, create an active Wave and share its unique survey URL (<code class="bg-gray-100 px-1.5 py-0.5 text-xs">/direction/survey.php?slug=...</code>). Respondents need no login; duplicate submissions are prevented by a scoped completion cookie.</li>
+                <li><strong>Create Wave 1:</strong> Inside your project, create an active Wave and share its unique survey URL (<code class="bg-gray-100 px-1.5 py-0.5 text-xs">/tug-of-war/survey.php?slug=...</code>). Respondents need no login; duplicate submissions are prevented by a scoped completion cookie.</li>
                 <li><strong>De-Biased Respondent Flow:</strong> Bipole rating questions appear first in randomized order (defaulting to neutral 0), with demographic/profiling questions appended at the end to prevent priming bias.</li>
                 <li><strong>Follow-Up Waves (Delphi):</strong> After a strategy workshop, create Wave 2 linked to Wave 1 as its <em>Previous Wave</em> to measure how consensus shifted.</li>
             </ul>
@@ -54,10 +54,10 @@ require_once __DIR__ . '/header.php';
         </div>
 
         <div class="pt-4 flex flex-wrap gap-4">
-            <a href="/direction/" class="bg-brand-dark text-brand-light px-8 py-4 font-bold text-sm uppercase tracking-widest messy-border hover:bg-brand-orange transition-colors">
-                Open Direction &rarr;
+            <a href="/tug-of-war/" class="bg-brand-dark text-brand-light px-8 py-4 font-bold text-sm uppercase tracking-widest messy-border hover:bg-brand-orange transition-colors">
+                Open Tug of War &rarr;
             </a>
-            <a href="/direction/api.php" class="bg-white text-brand-dark px-8 py-4 font-bold text-sm uppercase tracking-widest messy-border-alt hover:bg-gray-100 transition-colors">
+            <a href="/tug-of-war/api.php" class="bg-white text-brand-dark px-8 py-4 font-bold text-sm uppercase tracking-widest messy-border-alt hover:bg-gray-100 transition-colors">
                 API &amp; Agent Docs
             </a>
         </div>

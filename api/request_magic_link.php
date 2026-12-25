@@ -45,11 +45,11 @@ try {
     $protocol = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off' || $_SERVER['SERVER_PORT'] == 443) ? "https://" : "http://";
     $domainName = $_SERVER['HTTP_HOST'];
     // In some local/dev setups, we might be in a subfolder. Let's build the base URL intelligently:
-    $baseURL = $protocol . $domainName . '/direction'; 
+    $baseURL = $protocol . $domainName . '/tug-of-war'; 
     $magicLinkUrl = $baseURL . "/authenticate.php?email=" . urlencode($email) . "&token=" . $rawToken;
 
-    $subject = "Your Login Link for Direction";
-    $message = "Hello,\n\nClick the link below to log in to your Direction dashboard:\n\n" . $magicLinkUrl . "\n\nThis link will expire in 15 minutes.\n\nThanks,\nThe Direction Team";
+    $subject = "Your Login Link for Tug of War";
+    $message = "Hello,\n\nClick the link below to log in to your Tug of War dashboard:\n\n" . $magicLinkUrl . "\n\nThis link will expire in 15 minutes.\n\nThanks,\nThe Tug of War Team";
     $headers = "From: noreply@" . $domainName . "\r\n";
     $headers .= "Reply-To: noreply@" . $domainName . "\r\n";
     $headers .= "X-Mailer: PHP/" . phpversion();

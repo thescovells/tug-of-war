@@ -1,0 +1,16 @@
+{
+  "slug": "tug-of-war",
+  "name": "Tug of War",
+  "tagline": "Strategic Alignment & Delphi Wave Studio",
+  "category": "Unscrapable Insights",
+  "image_url": "assets/cards/tug-of-war.png",
+  "insight_text": "Leadership teams almost always think they are aligned—until you ask everyone privately to choose between two real trade-offs. Tug of War surfaces hidden divergence across departments and tracks whether your strategy workshops actually move the room closer together over time.",
+  "what_it_does": "A longitudinal strategic alignment survey tool built around bipole semantic differential scales, epistemic certainty weighting, 2D quadrant matrices, and multi-wave Delphi convergence tracking.",
+  "how_it_works": "Build or CSV-import bipole trade-off scales and 2D quadrant matrices, launch anonymous Survey Waves with randomized question order and k-anonymity protection, then track multi-wave centroid shifts and Delphi Consensus Scores over time.",
+  "version": "1.0.0",
+  "status": "live",
+  "github_link": "https://github.com/thescovells/tug-of-war",
+  "live_link": "https://scovell.xyz/tug-of-war/",
+  "table_prefix": "direction_",
+  "license": "GPL-3.0"
+}

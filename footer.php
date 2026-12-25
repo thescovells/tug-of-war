@@ -1,14 +1,14 @@
 <?php
 /**
- * Direction - App-Specific Footer
+ * Tug of War - App-Specific Footer
  */
-$app_slug = 'direction';
+$app_slug = 'tug-of-war';
 ?>
     <footer class="bg-brand-dark text-gray-400 py-12 px-6 border-t-8 border-brand-orange mt-auto">
         <div class="max-w-6xl mx-auto">
             <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-8 mb-10">
                 <div>
-                    <h3 class="font-display font-black text-xl text-white uppercase tracking-tighter mb-2">Direction</h3>
+                    <h3 class="font-display font-black text-xl text-white uppercase tracking-tighter mb-2">Tug of War</h3>
                     <p class="text-sm max-w-md">Longitudinal team alignment surveys with bipole scales, epistemic certainty weighting, 2D quadrant matrices, and Delphi convergence vectors.</p>
                 </div>
 
@@ -16,7 +16,7 @@ $app_slug = 'direction';
                     <?php require_once __DIR__ . '/../components/footer-links.php'; ?>
                     <div class="flex flex-wrap gap-6 text-xs font-bold uppercase tracking-wider">
                         <a href="/about.php" class="text-gray-400 hover:text-brand-orange transition-colors">About TheScovells</a>
-                        <a href="https://github.com/thescovells/direction" target="_blank" rel="noopener noreferrer" class="text-brand-orange hover:text-white transition-colors">Fork on GitHub &rarr;</a>
+                        <a href="https://github.com/thescovells/tug-of-war" target="_blank" rel="noopener noreferrer" class="text-brand-orange hover:text-white transition-colors">Fork on GitHub &rarr;</a>
                     </div>
                 </div>
             </div>

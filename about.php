@@ -1,6 +1,6 @@
 <?php
-$app_slug = 'direction';
-$page_title = 'About Direction';
+$app_slug = 'tug-of-war';
+$page_title = 'About Tug of War';
 require_once __DIR__ . '/header.php';
 ?>
 
@@ -12,7 +12,7 @@ require_once __DIR__ . '/header.php';
                 Measure alignment, <span class="text-brand-orange">not politeness.</span>
             </h2>
             <p class="text-xl text-gray-700 font-medium max-w-3xl">
-                Direction is a longitudinal strategic alignment survey tool built around bipole semantic differential scales, epistemic certainty weighting, 2D quadrant matrices, and multi-wave Delphi convergence tracking.
+                Tug of War is a longitudinal strategic alignment survey tool built around bipole semantic differential scales, epistemic certainty weighting, 2D quadrant matrices, and multi-wave Delphi convergence tracking.
             </p>
         </div>
 
@@ -20,7 +20,7 @@ require_once __DIR__ . '/header.php';
         <div class="bg-brand-dark text-brand-light p-8 md:p-10 messy-border space-y-4">
             <h3 class="text-xs font-black uppercase tracking-[0.2em] text-brand-orange">The Unscrapable Insight</h3>
             <p class="text-2xl md:text-3xl font-display font-bold leading-snug">
-                &ldquo;Leadership teams almost always think they are aligned—until you ask everyone privately to choose between two real trade-offs. Direction surfaces hidden divergence across departments and tracks whether your strategy workshops actually move the room closer together over time.&rdquo;
+                &ldquo;Leadership teams almost always think they are aligned—until you ask everyone privately to choose between two real trade-offs. Tug of War surfaces hidden divergence across departments and tracks whether your strategy workshops actually move the room closer together over time.&rdquo;
             </p>
         </div>
 
@@ -59,13 +59,13 @@ require_once __DIR__ . '/header.php';
         </div>
 
         <div class="pt-4 flex flex-wrap gap-4">
-            <a href="/direction/" class="bg-brand-dark text-brand-light px-8 py-4 font-bold text-sm uppercase tracking-widest messy-border hover:bg-brand-orange transition-colors">
-                Launch Direction &rarr;
+            <a href="/tug-of-war/" class="bg-brand-dark text-brand-light px-8 py-4 font-bold text-sm uppercase tracking-widest messy-border hover:bg-brand-orange transition-colors">
+                Launch Tug of War &rarr;
             </a>
-            <a href="/direction/manual.php" class="bg-white text-brand-dark px-8 py-4 font-bold text-sm uppercase tracking-widest messy-border-alt hover:bg-gray-100 transition-colors">
+            <a href="/tug-of-war/manual.php" class="bg-white text-brand-dark px-8 py-4 font-bold text-sm uppercase tracking-widest messy-border-alt hover:bg-gray-100 transition-colors">
                 Read Facilitator Manual
             </a>
-            <a href="https://github.com/thescovells/direction" target="_blank" rel="noopener noreferrer" class="bg-white text-brand-dark px-8 py-4 font-bold text-sm uppercase tracking-widest border-2 border-brand-dark hover:bg-brand-dark hover:text-white transition-colors">
+            <a href="https://github.com/thescovells/tug-of-war" target="_blank" rel="noopener noreferrer" class="bg-white text-brand-dark px-8 py-4 font-bold text-sm uppercase tracking-widest border-2 border-brand-dark hover:bg-brand-dark hover:text-white transition-colors">
                 View Source on GitHub
             </a>
         </div>

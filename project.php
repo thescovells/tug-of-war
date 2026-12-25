@@ -33,6 +33,7 @@ $waves = $stmtWaves->fetchAll(PDO::FETCH_ASSOC);
 
 // Handle actions
 if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['action'])) {
+    verify_csrf();
     if ($_POST['action'] === 'create_wave') {
         $name = filter_input(INPUT_POST, 'wave_name', FILTER_SANITIZE_STRING);
         // previous_wave_id is no longer set at creation
@@ -61,7 +62,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['action'])) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title><?php echo htmlspecialchars($project['name']); ?> - Direction</title>
+    <title><?php echo htmlspecialchars($project['name']); ?> - Tug of War</title>
+    <?php echo csrf_head_snippet(); ?>
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
     <script>
@@ -103,7 +105,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['action'])) {
             <ul class="divide-y divide-gray-200">
                 <?php foreach ($waves as $wave): 
                     $protocol = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off' || $_SERVER['SERVER_PORT'] == 443) ? "https://" : "http://";
-                    $shareLink = $protocol . $_SERVER['HTTP_HOST'] . "/direction/survey.php?slug=" . $wave['slug'];
+                    $shareLink = $protocol . $_SERVER['HTTP_HOST'] . "/tug-of-war/survey.php?slug=" . $wave['slug'];
                 ?>
                 <li class="px-6 py-6 hover:bg-gray-50">
                     <div class="flex justify-between items-center">
@@ -117,6 +119,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['action'])) {
                         <div class="flex space-x-3 items-center">
                             <?php if ($wave['status'] === 'draft'): ?>
                             <form method="POST" class="inline m-0">
+                                <input type="hidden" name="csrf_token" value="<?php echo htmlspecialchars(csrf_token(), ENT_QUOTES, 'UTF-8'); ?>">
                                 <input type="hidden" name="action" value="publish_wave">
                                 <input type="hidden" name="wave_id" value="<?php echo htmlspecialchars($wave['id']); ?>">
                                 <button type="submit" class="flex items-center text-sm bg-green-600 text-white px-4 py-2 rounded-md hover:bg-green-700 font-bold transition shadow-sm mr-2 select-none">
@@ -158,6 +161,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['action'])) {
         <div class="bg-white rounded-lg shadow-xl max-w-md w-full p-6">
             <h3 class="text-xl font-bold text-gray-800 mb-4">Create New Survey Wave</h3>
             <form method="POST">
+                <input type="hidden" name="csrf_token" value="<?php echo htmlspecialchars(csrf_token(), ENT_QUOTES, 'UTF-8'); ?>">
                 <input type="hidden" name="action" value="create_wave">
                 <div class="space-y-4">
                     <div>

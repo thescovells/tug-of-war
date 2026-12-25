@@ -12,7 +12,8 @@ if (isset($_SESSION['user_id'])) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login - Direction Survey Tool</title>
+    <title>Login - Tug of War</title>
+    <?php echo csrf_head_snippet(); ?>
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
     <style>
@@ -20,10 +21,10 @@ if (isset($_SESSION['user_id'])) {
     </style>
 </head>
 <body class="bg-gray-50 flex flex-col min-h-screen">
-    <?php $app_slug = 'direction'; require_once __DIR__ . '/../components/brand-bar.php'; ?>
+    <?php $app_slug = 'tug-of-war'; require_once __DIR__ . '/../components/brand-bar.php'; ?>
     <div class="flex-grow flex flex-col items-center justify-center px-4 py-12">
     <div class="bg-white p-8 rounded-xl shadow-lg max-w-md w-full border border-gray-200">
-        <h1 class="text-2xl font-bold text-gray-800 text-center mb-2">Direction Dashboard</h1>
+        <h1 class="text-2xl font-bold text-gray-800 text-center mb-2">Tug of War Dashboard</h1>
         <p class="text-xs text-gray-500 text-center mb-6">Strategic Alignment &amp; Longitudinal Delphi Survey Studio</p>
         
         <form id="loginForm" class="space-y-4">
@@ -44,15 +45,15 @@ if (isset($_SESSION['user_id'])) {
 
     <div class="text-center mt-6 text-xs text-gray-500 space-y-2">
         <div>
-            <a href="/direction/about.php" class="text-blue-600 hover:underline font-medium">About</a> &bull;
-            <a href="/direction/manual.php" class="text-blue-600 hover:underline font-medium">Manual</a> &bull;
-            <a href="/direction/api.php" class="text-blue-600 hover:underline font-medium">API Docs</a> &bull;
+            <a href="/tug-of-war/about.php" class="text-blue-600 hover:underline font-medium">About</a> &bull;
+            <a href="/tug-of-war/manual.php" class="text-blue-600 hover:underline font-medium">Manual</a> &bull;
+            <a href="/tug-of-war/api.php" class="text-blue-600 hover:underline font-medium">API Docs</a> &bull;
             <a href="/tools-database/" class="hover:underline">All Tools</a> &bull;
-            <a href="/help.php?app=direction" class="hover:underline">Get Help</a>
+            <a href="/help.php?app=tug-of-war" class="hover:underline">Get Help</a>
         </div>
         <div class="text-[11px] text-gray-400">
             Built with joyful friction by <a href="/" class="text-gray-700 font-semibold hover:underline">TheScovells</a> &bull;
-            <a href="https://github.com/thescovells/direction" target="_blank" rel="noopener noreferrer" class="hover:underline">GitHub (GPL 3.0)</a> &bull;
+            <a href="https://github.com/thescovells/tug-of-war" target="_blank" rel="noopener noreferrer" class="hover:underline">GitHub (GPL 3.0)</a> &bull;
             <a href="/privacy.php" class="hover:underline">Privacy</a>
         </div>
     </div>

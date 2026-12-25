@@ -70,7 +70,7 @@ try {
     // Drop the completion cookie (expires in 1 year)
     setcookie("wave_{$slug}_completed", "true", [
         'expires' => time() + (86400 * 365),
-        'path' => '/direction/',
+        'path' => '/tug-of-war/',
         'secure' => true,
         'httponly' => true,
         'samesite' => 'Lax'

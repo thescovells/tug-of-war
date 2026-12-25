@@ -22,22 +22,23 @@ try {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Direction - Dashboard</title>
+    <title>Tug of War - Dashboard</title>
+    <?php echo csrf_head_snippet(); ?>
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
     <style>body { font-family: 'Inter', sans-serif; }</style>
 </head>
 <body class="bg-gray-100 min-h-screen flex flex-col">
-    <?php $app_slug = 'direction'; require_once __DIR__ . '/../components/brand-bar.php'; ?>
+    <?php $app_slug = 'tug-of-war'; require_once __DIR__ . '/../components/brand-bar.php'; ?>
     <nav class="bg-white shadow">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between h-16">
                 <div class="flex items-center space-x-6">
-                    <h1 class="text-xl font-bold text-gray-800">Direction</h1>
+                    <h1 class="text-xl font-bold text-gray-800">Tug of War</h1>
                     <div class="hidden md:flex items-center space-x-4 text-xs font-semibold text-gray-500">
-                        <a href="/direction/manual.php" class="hover:text-gray-900">Manual</a>
-                        <a href="/direction/about.php" class="hover:text-gray-900">About</a>
-                        <a href="/direction/api.php" class="hover:text-gray-900">API</a>
+                        <a href="/tug-of-war/manual.php" class="hover:text-gray-900">Manual</a>
+                        <a href="/tug-of-war/about.php" class="hover:text-gray-900">About</a>
+                        <a href="/tug-of-war/api.php" class="hover:text-gray-900">API</a>
                     </div>
                 </div>
                 <div class="flex items-center">
