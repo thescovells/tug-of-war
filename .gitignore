@@ -1,0 +1,11 @@
+.DS_Store
+.agents/
+.vscode/
+config.local.php
+temp_script.js
+funcspec.pdf
+formuladetail.md
+functional_specification.md
+functional_spec.md
+table_definitions.md
+CSV Used/

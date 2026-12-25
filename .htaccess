@@ -1,0 +1,13 @@
+# Direction — Subdirectory Security & Isolation (/direction/)
+Options -Indexes
+
+# Prevent direct HTTP access to sensitive config, SQL, docs, and dotfiles
+<FilesMatch "^(config(\.local|\.example)?\.php|.*\.(sql|md|pdf)|\..*)$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Deny from all
+    </IfModule>
+</FilesMatch>
